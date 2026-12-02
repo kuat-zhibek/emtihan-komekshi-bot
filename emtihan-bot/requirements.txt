@@ -1,0 +1,4 @@
+python-telegram-bot==21.11.1
+google-genai
+python-docx
+python-dotenv
